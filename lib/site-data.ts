@@ -26,13 +26,13 @@ export const services = [
     icon: Ruler,
   },
   {
-    title: "Repairs & Refreshes",
+    title: "Playset Repair",
     description:
-      "Tighten hardware, replace worn parts, refresh swings, and make older sets feel solid again.",
+      "Board replacement, hardware tightening, swing replacement, safety inspections, and refresh work.",
     icon: Wrench,
   },
   {
-    title: "Relocation",
+    title: "Playset Relocation",
     description:
       "Disassemble, move, rebuild, and tune up playsets across the Denver area.",
     icon: MoveRight,
@@ -44,7 +44,7 @@ export const services = [
     icon: PenTool,
   },
   {
-    title: "Future Custom Builds",
+    title: "Full Custom Playsets",
     description:
       "Cedar-forward play structures designed for unusual yards and long-term backyard use.",
     icon: Trees,
