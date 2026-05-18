@@ -1,4 +1,6 @@
 import {
+  Camera,
+  CheckCircle2,
   Hammer,
   Map as MapIcon,
   Mountain,
@@ -12,37 +14,37 @@ import {
 
 export const services = [
   {
-    title: "Playset installation",
+    title: "Playset Installation",
     description:
-      "Professional assembly, anchoring, leveling, and final safety checks for new playsets.",
+      "Professional assembly, leveling, anchoring, and final safety checks for boxed and delivered playsets.",
     icon: Hammer,
   },
   {
-    title: "Yard-fit planning",
+    title: "Yard Fit Planning",
     description:
-      "We map access, slope, setbacks, drainage, sun, and safe use zones before the build.",
+      "A practical layout recommendation based on slope, access, setbacks, drainage, sun, and safe use zones.",
     icon: Ruler,
   },
   {
-    title: "Playset repair",
+    title: "Repairs & Refreshes",
     description:
-      "Replace worn boards, tighten hardware, restore swings, and extend the life of existing sets.",
+      "Tighten hardware, replace worn parts, refresh swings, and make older sets feel solid again.",
     icon: Wrench,
   },
   {
-    title: "Playset relocation",
+    title: "Relocation",
     description:
       "Disassemble, move, rebuild, and tune up playsets across the Denver area.",
     icon: MoveRight,
   },
   {
-    title: "Custom add-ons",
+    title: "Custom Add-ons",
     description:
-      "Slides, swings, climbing walls, shade, platforms, and layout changes for growing families.",
+      "Slides, swings, climbing walls, shade, platforms, and layout changes for growing kids.",
     icon: PenTool,
   },
   {
-    title: "Future custom builds",
+    title: "Future Custom Builds",
     description:
       "Cedar-forward play structures designed for unusual yards and long-term backyard use.",
     icon: Trees,
@@ -53,7 +55,7 @@ export const yardTypes = [
   {
     title: "Small yards",
     description:
-      "Compact playset layouts that protect usable patio, garden, and dog-run space.",
+      "Compact layouts that keep patios, garden beds, gates, and dog runs usable.",
     metric: "tight footprint",
   },
   {
@@ -63,10 +65,10 @@ export const yardTypes = [
     metric: "grade aware",
   },
   {
-    title: "Narrow side yards",
+    title: "Awkward access",
     description:
-      "Access-conscious layouts for townhomes, alleys, fences, and hard-to-reach installs.",
-    metric: "access first",
+      "Planning for tight gates, alleys, fences, townhomes, and difficult carry paths.",
+    metric: "gate aware",
   },
   {
     title: "Odd-shaped yards",
@@ -77,32 +79,53 @@ export const yardTypes = [
 ];
 
 export const processSteps = [
-  "Send yard photos and basic measurements.",
-  "We assess slope, access, surface, and play zones.",
-  "You get a clear quote with fit recommendations.",
-  "We install, repair, relocate, or upgrade the set.",
+  "Send photos",
+  "Get a yard-fit recommendation",
+  "Approve the quote",
+  "We install, level, anchor, and inspect",
 ];
 
 export const faqs = [
   {
-    question: "Do you work with sloped yards?",
+    question:
+      "Can you install playsets from Costco, Home Depot, Amazon, or Backyard Discovery?",
     answer:
-      "Yes. Sloped and awkward yards are central to the business. We plan leveling, anchoring, and layout before recommending a set.",
+      "Yes. We install many boxed and delivered playsets, including common big-box and online brands. Send the model link or photos of the boxes so we can confirm fit, access, and install requirements.",
   },
   {
-    question: "Can you move a used playset?",
+    question: "What if my yard is sloped?",
     answer:
-      "Yes. We can disassemble, transport, rebuild, and inspect many existing playsets depending on condition and access.",
+      "Sloped yards are a core use case. We review grade, drainage, level play zones, anchoring, and whether the selected set makes sense before quoting the install.",
   },
   {
-    question: "Do you sell custom playsets today?",
+    question: "Can you help me pick a playset before I buy it?",
     answer:
-      "Full custom builds are planned as the company grows. The initial focus is installation, repair, relocation, add-ons, and yard-fit planning.",
+      "Yes. Yard-fit planning can help you avoid buying a set that is too wide, too tall, hard to access, or poorly matched to your slope and safe-use area.",
   },
   {
-    question: "What areas do you serve?",
+    question: "Do you repair old playsets?",
     answer:
-      "The initial service area is Denver and nearby Colorado communities. Longer trips can be reviewed during quoting.",
+      "Yes. We can inspect, tighten, refresh, and repair many existing playsets depending on condition, parts availability, and whether the structure is still safe to keep in service.",
+  },
+  {
+    question: "Can you move a playset from one house to another?",
+    answer:
+      "Often, yes. We can evaluate disassembly, transport, rebuild, leveling, anchoring, and any repair work needed after the move.",
+  },
+  {
+    question: "Do you build fully custom playsets?",
+    answer:
+      "Fully custom builds are planned as the company grows. Today, the focus is installation, yard-fit planning, repairs, relocations, and custom add-ons.",
+  },
+  {
+    question: "Do you handle ground prep?",
+    answer:
+      "We can handle practical prep tied to the install, including leveling recommendations, placement planning, anchoring, and surfacing guidance. Larger excavation or landscaping needs can be scoped during quoting.",
+  },
+  {
+    question: "How fast can installation happen before a birthday or event?",
+    answer:
+      "Timing depends on schedule, weather, playset complexity, and whether the site is ready. Send photos and the event date early so we can give you a realistic path.",
   },
 ];
 
@@ -113,6 +136,61 @@ export const galleryItems = [
   "Climbing wall add-on",
   "Narrow-yard layout",
   "Repair and refresh",
+];
+
+export const trustItems = [
+  "Boxed kit installs",
+  "Sloped yard solutions",
+  "Small yard layouts",
+  "Repairs & relocations",
+  "Custom add-ons",
+];
+
+export const parentProblems = [
+  "The yard is too small for the playset you want.",
+  "The yard is sloped and every flat spot is already spoken for.",
+  "The gate, alley, fence, or side-yard access is awkward.",
+  "The big-box installer looked at the yard and said no.",
+  "The boxes arrived and assembly turned into a second job.",
+  "A birthday or event is coming up and the set needs to be safe, level, and solid.",
+];
+
+export const addOns = [
+  "Extra swings",
+  "Rock walls",
+  "Monkey bars",
+  "Shade panels",
+  "Telescope and steering wheel kits",
+  "Safer access steps",
+  "Platform adjustments",
+  "Anchor and hardware upgrades",
+];
+
+export const qualityChecks = [
+  {
+    title: "Level where it matters",
+    description:
+      "We look at grade, landing zones, ladder angles, and platform height so the structure works with the yard.",
+    icon: Ruler,
+  },
+  {
+    title: "Anchored for real use",
+    description:
+      "Installations are tightened, anchored, and checked for movement before kids start climbing.",
+    icon: ShieldCheck,
+  },
+  {
+    title: "Photo-first quoting",
+    description:
+      "Good photos help us flag access, slope, surface, and fit problems before install day.",
+    icon: Camera,
+  },
+  {
+    title: "Final inspection",
+    description:
+      "Hardware, swings, slides, ladders, and high-use areas get a final pass before we call it complete.",
+    icon: CheckCircle2,
+  },
 ];
 
 export const navItems = [

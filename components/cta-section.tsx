@@ -9,17 +9,18 @@ export function CTASection() {
         <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-primary">
-              Yard-fit first
+              Final step
             </p>
             <h2 className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight sm:text-4xl">
-              Send the awkward photos. We will tell you what can actually work.
+              Ready to find out what fits your yard?
             </h2>
             <p className="mt-4 max-w-2xl text-muted-foreground">
-              Share slope, access, measurements, and the playset goal. We will
-              turn constraints into a practical plan.
+              Send photos, measurements, the playset model if you have one, and
+              any timing constraints. We will turn the yard into a practical
+              quote.
             </p>
           </div>
-          <Button asChild size="lg">
+          <Button asChild size="lg" className="h-14 px-8 text-base">
             <Link href="/quote">
               Get a Yard Fit Quote
               <ArrowRight className="size-4" />
