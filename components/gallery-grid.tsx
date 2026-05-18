@@ -1,8 +1,34 @@
 import { galleryItems } from "@/lib/site-data";
+import { TreehouseWrapScene } from "./treehouse-wrap-scene";
 
 export function GalleryGrid() {
   return (
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="group overflow-hidden rounded-2xl border border-border bg-card sm:col-span-2 lg:col-span-3">
+        <div className="grid min-w-0 lg:grid-cols-[1.35fr_0.65fr]">
+          <div className="min-w-0 aspect-[16/10] lg:aspect-[16/7]">
+            <TreehouseWrapScene />
+          </div>
+          <div className="flex min-w-0 flex-col justify-between p-6 sm:p-8">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+                Featured 3D project
+              </p>
+              <h2 className="mt-4 text-3xl font-semibold tracking-tight text-wrap">
+                The Treehouse Wrap
+              </h2>
+              <p className="mt-4 text-wrap leading-7 text-muted-foreground">
+                A custom structure built around a huge mature tree, with deck
+                sections wrapping the trunk and a suspended bridge.
+              </p>
+            </div>
+            <p className="mt-8 text-wrap text-sm text-muted-foreground">
+              Concept rendering inspired by a wraparound backyard treehouse
+              playset.
+            </p>
+          </div>
+        </div>
+      </div>
       {galleryItems.map((item, index) => (
         <div
           key={item}

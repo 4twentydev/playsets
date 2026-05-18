@@ -26,6 +26,7 @@
     "react-hook-form": "latest",
     "resend": "latest",
     "tailwind-merge": "latest",
+    "three": "^0.184.0",
     "zod": "latest"
   },
   "devDependencies": {
@@ -34,6 +35,7 @@
     "@types/node": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
+    "@types/three": "^0.184.1",
     "drizzle-kit": "latest",
     "tailwindcss": "latest",
     "tw-animate-css": "latest",
